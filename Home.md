@@ -1,6 +1,6 @@
 支持 V2Ray 绝大多数传输协议，WebSocket + TLS，HTTP/2，Shadowsocks，动态端口，集成 BBR 和锐速优化等。
 
-前言
+# 前言
 V2Ray 官网：https://www.v2ray.com
 
 V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 V2Ray 的配置略复杂，GUI 客户端不完善，所以 V2Ray 并没有像 Shadowsocks 在科学上网人群之中那么流行。
@@ -9,24 +9,14 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 
 如果你是毫无经验的小白，搭建 V2Ray 请看此教程：V2Ray搭建详细图文教程
 
-更新日志
-2018-01-28
-第一个完善版本发布…
-2018-5-2
-支持 HTTP/2 … 懒得发一个版本就在这里写一下
-2018-5-26
-支持 Socks5 …
-2019-1-5
-v3 版本，更加好用了。新年快乐！
-
-这是一个提示
+# 这是一个提示
 真是无聊，折腾啥啊。如果你担心 IP 被墙，建议买个 搬瓦工 Just My Socks 先凑合用着就可以了，被墙自动换 IP，无须担心 IP 被墙！Just My Socks 是搬瓦工出品的代理服务，质量可靠，优质 CN2 GIA 线路，并且支持退款，放心无忧。
 
-温馨提示
+# 温馨提示
 特么这个脚本没有挖矿，没有挖矿，没有挖矿。 我很抱歉……认真的开了个玩笑
 脚本是开源的，开源地址： https://github.com/233boy/v2ray
 
-功能特点
+# 功能特点
 支持 V2Ray 多数传输协议
 支持 WebSocket + TLS / HTTP/2
 支持 动态端口 (WebSocket + TLS，Socks5， HTTP/2 除外)
@@ -53,7 +43,7 @@ v3 版本，更加好用了。新年快乐！
 
 哈哈哈..我故意要写够 23 条的。说着当然，脚本肯定都会有如上所说的功能。
 
-安装或卸载
+# 安装或卸载
 温馨提醒，此脚本默认屏蔽一些不友好的网站！(仅限轮子相关)
 
 要求：Ubuntu 16+ / Debian 8+ / CentOS 7+ 系统
@@ -63,7 +53,7 @@ v3 版本，更加好用了。新年快乐！
 在这里可以找到 搬瓦工 VPS 套餐大全 ，优惠码在这里： 搬瓦工 VPS 优惠码
 使用 root 用户输入下面命令安装或卸载
 
-bash <(curl -s -L https://git.io/v2ray.sh)
+`bash <(curl -s -L https://git.io/v2ray.sh)`
 如果提示 curl: command not found ，那是因为你的 VPS 没装 Curl
 ubuntu/debian 系统安装 Curl 方法: apt-get update -y && apt-get install curl -y
 centos 系统安装 Curl 方法: yum update -y && yum install curl -y
@@ -155,19 +145,11 @@ Github 反馈： https://github.com/233boy/v2ray/issues
 备份地址： https://github.com/233boy/v2ray/fork
 安装方法，确保你已经 Fork 了脚本，将 233boy 修改成你的 Github 用户名
 
-git clone https://github.com/233boy/v2ray -b master
-cd v2ray
-chmod +x install.sh
-./install.sh local
+`git clone https://github.com/233boy/v2ray -b master`
+`cd v2ray`
+`chmod +x install.sh`
+`./install.sh local`
 如果提示 git 命令不可用，那就自己安装咯，不会安装啊？我也不知道啊。哈哈
-
-及时更新脚本
-为确保你能愉快使用，请留意使用 v2ray update.sh 命令来更新管理脚本。
-脚本难免会有 BUG，所以建议有空就检查一下更新情况。
-
-关注脚本最新动态
-本人会在 本站 Telegram 公告频道 推送脚本最新动态相关，如果你使用 Telegram 的话，可以关注一下。
-当然啦，你也可以加入 本站 Telegram 群组 来吹水。
 
 资助 V2Ray
 如果你觉得 V2Ray 很好用，能解决你的某些问题，请考虑 资助 V2Ray 发展 。
